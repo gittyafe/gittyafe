@@ -2,7 +2,7 @@
 
 Software developer, Software Engineering graduate (MAHAT) and graduate of the KamaTech & Gong program (2026). Completing a B.Sc. in Computer Science at the Open University of Israel.
 
-I enjoy understanding systems end to end, from low-level C to real-time distributed services, and I work with Java, Python, C#, TypeScript and C.
+I enjoy understanding systems end to end, from low-level C to real-time distributed services, and I work with Java, Python, C#, TypeScript, C and C++.
 
 ## Featured projects
 
@@ -19,4 +19,4 @@ I also worked on **Resonance-Flow**, a multi-team microservices platform at Kama
 
 ## Tech
 
-Java · Spring Boot · Python · FastAPI · C# · .NET · TypeScript · React · Angular · C · Kafka · RabbitMQ · PostgreSQL · Redis · Docker · Kubernetes · Prometheus · Grafana
+Java · Spring Boot · Python · FastAPI · C# · .NET · TypeScript · React · Angular · C · C++ · Kafka · RabbitMQ · PostgreSQL · Redis · Docker · Kubernetes · Prometheus · Grafana
