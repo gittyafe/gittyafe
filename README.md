@@ -8,6 +8,7 @@ I enjoy understanding systems end to end, from low-level C to real-time distribu
 
 | Project | What it is | Tech |
 | --- | --- | --- |
+| [KF Chess]([https://github.com/gittyafe/KF_Chess](https://github.com/gittyafe/Kung_Fu_Chess)) | Distributed real-time multiplayer chess | C++, CMake |
 | [KF Chess](https://github.com/gittyafe/KF_Chess) | Distributed real-time multiplayer chess with matchmaking and 200+ unit tests | Java, Spring Boot, NATS, Redis, PostgreSQL |
 | [AI Question Generator](https://github.com/gittyafe/topic-MCP) | Generates questions on any topic and scores the answers with an LLM | Python, FastAPI, Gemini API, Streamlit |
 | [Code Analysis & Version Control Tool](https://github.com/gittyafe/final_project_python) | AST-based code analyzer with a FastAPI service and charts, plus a Git-like CLI | Python, FastAPI, AST, matplotlib |
